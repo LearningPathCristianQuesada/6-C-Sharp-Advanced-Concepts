@@ -1,0 +1,14 @@
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/bin/Debug/net8.0/RepositoryDemo
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/bin/Debug/net8.0/RepositoryDemo.deps.json
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/bin/Debug/net8.0/RepositoryDemo.runtimeconfig.json
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/bin/Debug/net8.0/RepositoryDemo.dll
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/bin/Debug/net8.0/RepositoryDemo.pdb
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/RepositoryDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/RepositoryDemo.AssemblyInfoInputs.cache
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/RepositoryDemo.AssemblyInfo.cs
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/RepositoryDemo.csproj.CoreCompileInputs.cache
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/RepositoryDemo.dll
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/refint/RepositoryDemo.dll
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/RepositoryDemo.pdb
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/RepositoryDemo.genruntimeconfig.cache
+/home/coscristian/Documentos/cadvanced/RepositoryDemo/obj/Debug/net8.0/ref/RepositoryDemo.dll
